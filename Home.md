@@ -1,3 +1,5 @@
-Welcome to the projectdocs wiki!
+Homepage for the project
+
+h2. Notes
 
 [[Wednesday, May 13th 2015]]
