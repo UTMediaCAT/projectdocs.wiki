@@ -1,9 +1,9 @@
 Homepage for the project
 
-h2. Notes
+### Notes
 
 [[Wednesday, May 13th 2015]]
 
-h2. Resources
+### Resources
 
 [[Source use cases and Project URLS]]
