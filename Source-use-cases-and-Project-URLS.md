@@ -1,13 +1,17 @@
 See email for passwords
 
-h3. Jai, Yuya, Roger:
+h3.Jai, Yuya, Roger:
+
 http://kujira.ca/admin
+
 All our project details (CRC’s, Plans, etc.) can found at http://jaisughand.com/voyage/
 
-h3. Paul:
+h3.Paul:
+
 http://104.236.42.23/
 
-h3. William:
+h3.William:
+
 http://gq3mwt28.cloudapp.net (must be accessed from a utoronto ip)
 
 Consolidated use cases can be accessed and edited via this document: https://docs.google.com/spreadsheets/d/1FROpHbhkee8Pov1XeePDlL0okeFtnqIhLOvdl7u1I5U/edit?usp=sharing
