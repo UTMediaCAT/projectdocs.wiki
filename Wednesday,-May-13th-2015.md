@@ -11,9 +11,12 @@
 
 
 
-discussion of project management tools:
--the DSU has redmine and an agile plugin
--slack, piazza
+discussion of project management tools:  
+
+-the DSU has redmine and an agile plugin  
+
+-slack, piazza  
+
 
 next meetings:
 
