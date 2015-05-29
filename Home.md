@@ -6,7 +6,7 @@ Homepage for the project
 
 [[Friday, May 22nd 2015]]
 
-[[Thursday, May 29 2015]]
+[[Thursday, May 28 2015]]
 
 ### Resources
 
