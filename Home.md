@@ -8,6 +8,8 @@ Homepage for the project
 
 [[Thursday, May 28 2015]]
 
+[[Thursday, July 2nd, 2015]]
+
 ### Resources
 
 [[Source use cases and Project URLS]]
