@@ -12,7 +12,7 @@ Homepage for the project
 
 [[Thursday, July 9th, 2015]]
 
-[[Friday, July 17th, 2015]]
+[[Friday, July 17th 2015]]
 
 ### Resources
 
