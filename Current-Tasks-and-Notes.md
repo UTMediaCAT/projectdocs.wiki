@@ -9,13 +9,14 @@ Upgrade Newspaper/Python
 Optimizing plan b crawler:
 * multi-thread on single site: where one process is downloading/queuing and one process is analyzing metadata 
 * multi-threading for multiple sites: leave for later
-*  remember what's not an article - Not yet assigned
+* question regarding regular expressions, and whether there should be some kind of automated interface to alert user of url patterns or subdomains that are not bringing up hits - we'll think about this.
+* remember what's not an article - Not yet assigned
 * a way to discover new articles, eg "this week's stories"  - Not yet assigned
 * 3rd party search - Not yet assigned
 
 Test plan B on NYT, CNN, BBC 
 * dependent on upgrading python, perhaps by Sep 17th, if not Sep 24th
-**upgrade is done, "crawler straying off" issue - crawler seems to get stuck in video or other path: Yuya will look for ways to produce a "regular expression" of URL (white/black list) 
+** upgrade is done, "crawler straying off" issue - crawler seems to get stuck in video or other path: Yuya will look for ways to produce a "regular expression" of URL (white/black list) 
 ** problem that the crawler is treating the same url as distinct urls - William has a solution (Sep 24th) 
 ** code needs to be modified so it doesn't skip something
 ** question: does anyone get mad at us, kick out our user agent.
