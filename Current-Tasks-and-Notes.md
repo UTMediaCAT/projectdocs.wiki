@@ -16,10 +16,11 @@ Optimizing plan b crawler:
 
 Test plan B on NYT, CNN, BBC 
 * dependent on upgrading python, perhaps by Sep 17th, if not Sep 24th
-** upgrade is done, "crawler straying off" issue - crawler seems to get stuck in video or other path: Yuya will look for ways to produce a "regular expression" of URL (white/black list) 
-** problem that the crawler is treating the same url as distinct urls - William has a solution (Sep 24th) 
-** code needs to be modified so it doesn't skip something
-** question: does anyone get mad at us, kick out our user agent.
+
+- upgrade is done, "crawler straying off" issue - crawler seems to get stuck in video or other path: Yuya will look for ways to produce a "regular expression" of URL (white/black list) 
+- problem that the crawler is treating the same url as distinct urls - William has a solution (Sep 24th) 
+- code needs to be modified so it doesn't skip something
+- question: does anyone get mad at us, kick out our user agent?
 
 Alias/Tags
 * Jai has written code for scope alias and tags, needs to be tested, leave for now.
