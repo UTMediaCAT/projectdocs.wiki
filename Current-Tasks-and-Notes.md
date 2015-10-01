@@ -1,5 +1,6 @@
 # Image preservation and style sheets preservation
 * Oct 1: Roger figure out how to use PhantomJS & WPull to get an html output, which runs javascript. This week Jai/Roger will look to see if it's possible to do direct to WARC (preferable to having an export to WARC or conversion from HTML). If so, that's what we'll use.
+
 ## OLD:
 * WarC vs Zotero-like ability to snapshot? Jai: snapshot is possible. Kim writes why WARC is far preferable. Problem: not easy to WARC a javascript
 * PhantomJS:  does a PDF of the webpage, but the "print-out" version, doesn't have selectable text (not good)
