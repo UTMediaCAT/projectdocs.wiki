@@ -40,7 +40,7 @@
 - question: does anyone get mad at us, kick out our user agent?
 
 # CSS Selectors
-* Oct 1: Vinnie will start looking at the old article database, when available (Yuya setting up), in order to start comparing column entries with timestamp/date and find problems.
+* Oct 1: Vinnie will start looking at the old article database, when available (Yuya setting up), in order to start comparing column entries with timestamp/date and Author and (1) generate a list of problems (like Eldiflor's) and (2) then start to find CSS Selectors.
 * Vinnie & Alejandro learned how to find css selectors, Vinnie will try to do a few for Sep 24th.
 * Vinnie has done most of the sites, and had trouble with two sites
 * in addition to CSS selector: need reg ex to identify the metadata, eg. if author says "by Name", need reg ex that can strip out "by". So Vinnie will eventually need to write the regex for each site where there's an issue. -- not for now.
