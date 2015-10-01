@@ -1,4 +1,4 @@
-To start, copy and pate jquery into the console.
+To start, copy and paste jquery into the console.
 
 To search "$("___")"
 
