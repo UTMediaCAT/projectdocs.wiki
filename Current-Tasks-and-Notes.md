@@ -18,7 +18,9 @@ OLD:
 * Oct 1: William will implement newspaper code for analysis, and Yuya will test it; William/Yuya will also implement a log per web domain per crawl (instead of all together)
 * Oct 1: fixes that were implemented to crawler need to be implemented in the multi-thread crawler, needs to be done manually - William
 
-## multi-threading on single site: where one process is downloading/queuing and one process is analyzing metadata * leave until later, need to iron out bugs with crawler first.
+## multi-threading on single site: 
+* where one process is downloading/queuing and one process is analyzing metadata 
+* leave until later, need to iron out bugs with crawler first.
 
 ## notes
 * Oct 1: readability issue was implemented over the summer, and this makes the crawl faster, but that also leads to greater instability, the source of the errors we saw this week.
