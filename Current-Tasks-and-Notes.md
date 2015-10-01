@@ -9,7 +9,7 @@ OLD:
 * Chrome javascript is available, but it isn't trivial to automate. Question: does the DSU have WARC'ing functionality they can give us? Maybe talk to Anya before going to all the trouble.
 * Yuya/Roger also looking at Warc issue
 
-# Test plan B on NYT, CNN, BBC (Crawler) 
+# Crawler (Plan B) Test on NYT, CNN, BBC  
 * Oct 1st: NYT crashed, cnn.com stuck on transcript.cnn.com, BBC going about half the speed of cnn.com. Next week: figure out an average rate per hour or day. 
 * Oct 1st: three instances running. We'll add exception handler to deal with normal breakdowns so that the crawl continues.
 
