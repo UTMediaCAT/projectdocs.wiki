@@ -1,5 +1,10 @@
 # Image preservation and style sheets preservation
-* Oct 1: Roger figure out how to use PhantomJS & WPull to get an html output, which runs javascript. This week Jai/Roger will look to see if it's possible to do direct to WARC (preferable to having an export to WARC or conversion from HTML). If so, that's what we'll use.
+## Oct 8
+* Roger and Jai managed to get the PhantomJS/WPull to get the WARC, but there's a problem with the speed
+* Roger/Jai believe that they can make it faster by figuring out what elements to ignore
+
+## Oct 1: 
+* Roger figure out how to use PhantomJS & WPull to get an html output, which runs javascript. This week Jai/Roger will look to see if it's possible to do direct to WARC (preferable to having an export to WARC or conversion from HTML). If so, that's what we'll use.
 
 ## OLD:
 * WarC vs Zotero-like ability to snapshot? Jai: snapshot is possible. Kim writes why WARC is far preferable. Problem: not easy to WARC a javascript
@@ -11,20 +16,29 @@
 * Yuya/Roger also looking at Warc issue
 
 # Crawler (Plan B) Test on NYT, CNN, BBC  
+## Oct 8
+* Seems like the unicode problem has been fixed, and the 3 instances have now been running for 12 hours without crashing
+* rates for speed: Cnn is 5000 pages/hour; NYT: 3700 pg/hr; BBC: 1700 pg/hr
+* keep doing the test, to get a sense; gone through 150,000 pages in last 12 hours with no hits
+
+## Oct 1
 * Oct 1st: NYT crashed, cnn.com stuck on transcript.cnn.com, BBC going about half the speed of cnn.com. Next week: figure out an average rate per hour or day. 
 * Oct 1st: three instances running. We'll add exception handler to deal with normal breakdowns so that the crawl continues.
 
 # Optimizing plan b crawler:
 ## multi-threading for multiple sites: 
-* Oct 1: William will implement newspaper code for analysis, and Yuya will test it; William/Yuya will also implement a log per web domain per crawl (instead of all together)
-* Oct 1: fixes that were implemented to crawler need to be implemented in the multi-thread crawler, needs to be done manually - William
+### Oct 8
+* William will implement newspaper code for analysis, and Yuya will test it; 
+* William/Yuya will also implement a log per web domain per crawl (instead of all together)
+* fixes that were implemented to crawler need to be implemented in the multi-thread crawler, needs to be done manually - William
+* keep on eye on this: readability issue was implemented over the summer, and this makes the crawl faster, but that also leads to greater instability, the source of the errors we saw this week.
 
 ## multi-threading on single site: 
 * where one process is downloading/queuing and one process is analyzing metadata 
 * leave until later, need to iron out bugs with crawler first.
 
 ## notes
-* Oct 1: readability issue was implemented over the summer, and this makes the crawl faster, but that also leads to greater instability, the source of the errors we saw this week.
+* Oct 1: 
  
 * question regarding regular expressions, and whether there should be some kind of automated interface to alert user of url patterns or subdomains that are not bringing up hits - we'll think about this.
 * remember what's not an article - Not yet assigned
@@ -40,7 +54,10 @@
 - question: does anyone get mad at us, kick out our user agent?
 
 # CSS Selectors
-* Oct 1: Vinnie will start looking at the old article database, when available (Yuya setting up), in order to start comparing column entries with timestamp/date and Author and (1) generate a list of problems (like Eldiflor's) and (2) then start to find CSS Selectors.
+## Oct 8
+* Vinnie will start looking at the old article database, when available (Yuya setting up), in order to start comparing column entries with timestamp/date and Author and (1) generate a list of problems (like Eldiflor's) and (2) then start to find CSS Selectors.
+
+### Old
 * Vinnie & Alejandro learned how to find css selectors, Vinnie will try to do a few for Sep 24th.
 * Vinnie has done most of the sites, and had trouble with two sites
 * in addition to CSS selector: need reg ex to identify the metadata, eg. if author says "by Name", need reg ex that can strip out "by". So Vinnie will eventually need to write the regex for each site where there's an issue. -- not for now.
