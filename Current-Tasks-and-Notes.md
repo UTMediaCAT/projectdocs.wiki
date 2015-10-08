@@ -39,7 +39,6 @@
 
 ## notes
 * Oct 1: 
- 
 * question regarding regular expressions, and whether there should be some kind of automated interface to alert user of url patterns or subdomains that are not bringing up hits - we'll think about this.
 * remember what's not an article - Not yet assigned
 * a way to discover new articles, eg "this week's stories"  - Not yet assigned
@@ -65,6 +64,9 @@
 
 # Alias/Tags
 * Jai has written code for scope alias and tags and cache, needs to be tested - OCt 1
+
+# Interface
+* Roger is suggesting to look at the following to update the stats: http://ironsummitmedia.github.io/startbootstrap-sb-admin-2/pages/index.html
 
 # Upgrade Newspaper/Python
 * newspaper: upgrading python and then this will run, and moved to digital ocean -- done 
