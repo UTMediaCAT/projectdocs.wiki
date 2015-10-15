@@ -27,6 +27,10 @@
 
 # Optimizing plan b crawler:
 ## multi-threading for multiple sites: 
+### Oct 15
+* Implemented multi-threading
+* Implemented log per site
+
 ### Oct 8
 * William will implement newspaper code for analysis, and Yuya will test it; 
 * William/Yuya will also implement a log per web domain per crawl (instead of all together)
@@ -53,6 +57,11 @@
 - question: does anyone get mad at us, kick out our user agent?
 
 # CSS Selectors
+## Oct 15
+* Vinnie is getting through this, and next week she'll bring a spreadsheet
+* Vinnie will also see if it's possible to keep both date posted and date modified, 
+* Yuya will add a column to the database for "date posted" in cases where this is available
+
 ## Oct 8
 * Vinnie will start looking at the old article database, when available (Yuya setting up), in order to start comparing column entries with timestamp/date and Author and (1) generate a list of problems (like Eldiflor's) and (2) then start to find CSS Selectors.
 
