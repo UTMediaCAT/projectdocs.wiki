@@ -1,3 +1,6 @@
+# Weekly sweeps
+## Oct 22:
+* Jai/Roger will look into setting up an instance of UTMediaCAT to scan twitter and domains that use Newspaper/RSS 
 # Image preservation and style sheets preservation
 ## Oct 15
 * generally, the WPull is working really well, takes about 100 seconds to generate the WARC 
@@ -20,6 +23,11 @@
 * Yuya/Roger also looking at Warc issue
 
 # Crawler (Plan B) Test on NYT, CNN, BBC  
+## Oct 22:
+* nothing picked up yet
+* freezes, and memory issues: debugging (William), need to catch just before it crashes
+*  
+
 ## Oct 15:
 * some problems with the NYT/BBC searches, probably not a unicode problem, and try to see if this is solved by next week.
 
@@ -70,6 +78,11 @@
 - question: does anyone get mad at us, kick out our user agent?
 
 # CSS Selectors
+## Oct 22
+* mondoweiss: need regular expressions to prevent duplicates b/c the comments are distinct
+* time zone stuff: apparently not difficult to maintain the TZ, but different websites handle this differently
+* also issue with the Washington Times, show it to us next week.
+
 ## Oct 15
 * Vinnie is getting through this, and next week she'll bring a spreadsheet
 * Vinnie will also see if it's possible to keep both date posted and date modified, 
