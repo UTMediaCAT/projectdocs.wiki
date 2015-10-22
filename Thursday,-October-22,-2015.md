@@ -29,3 +29,5 @@ Rogers and Jai to set up instance with newspaper running, run RSS feeds per week
 
 db merge shouldn't be an issue unless crawler updates
 scan twitter handles
+
+sometimes crawler will crawl original site page and comment page
