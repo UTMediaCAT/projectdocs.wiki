@@ -1,10 +1,18 @@
 # Weekly sweeps
+## Oct 29: 
+* in a day, found 161, not linear, first hour was a lot, then found less in the next 23
+* 
+
 ## Oct 22:
 * Jai/Roger will look into setting up an instance of UTMediaCAT to scan twitter and domains that use Newspaper/RSS 
 # Image preservation and style sheets preservation
 ## Oct 15
 * generally, the WPull is working really well, takes about 100 seconds to generate the WARC 
 * occasionally, some strange issues, like black background, but doesn't affect the text and links
+
+# WARC
+## Oct 29
+* WARC'ing also can take up a lot of memory, approx 2 minutes for each hit, need to implement a queue with a maximum number of simultaneous processes.
 
 ## Oct 8
 * Roger and Jai managed to get the PhantomJS/WPull to get the WARC, but there's a problem with the speed
@@ -23,6 +31,14 @@
 * Yuya/Roger also looking at Warc issue
 
 # Crawler (Plan B) Test on NYT, CNN, BBC  
+## Oct 29:
+* debugged problem of not picking anything up
+* memory issue: even with six minute interval of memory logging, we're not able to see why memory usage goes up suddenly
+* one possible solution is to do save state/database: probably best to do this for a variety of reasons
+* another solution is hashing and perhaps 64 bit hashing.
+* another possible solution: paging: using hard drive for RAM 
+* whether we need more server capacity
+ 
 ## Oct 22:
 * nothing picked up yet
 * freezes, and memory issues: debugging (William), need to catch just before it crashes
@@ -41,9 +57,10 @@
 * Oct 1st: three instances running. We'll add exception handler to deal with normal breakdowns so that the crawl continues.
 
 # Optimizing plan b crawler:
-## Google search optimization (Oct 15):
+## Priority Queuing (Oct 15):
 * search google for all aliases and then queue those hits.
 * problem: google doesn't search embedded links, would need a source code search for that, so Alejandro is going to write to google.
+* looking at getting backlinks from a company.
 
 ## multi-threading on single site: 
 * where one process is downloading/queuing and one process is analyzing metadata 
@@ -78,6 +95,11 @@
 - question: does anyone get mad at us, kick out our user agent?
 
 # CSS Selectors
+## Oct 29
+* CSS selector interface needs to be implemented
+* generally going well, and will go over with William next week
+* some problems from last week persist.
+
 ## Oct 22
 * mondoweiss: need regular expressions to prevent duplicates b/c the comments are distinct
 * time zone stuff: apparently not difficult to maintain the TZ, but different websites handle this differently
