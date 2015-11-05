@@ -1,7 +1,10 @@
+#Database:
+## Nov 5:
+*add the archiving of source articles that are found, and have this reflected in the interface
+
 # Weekly sweeps
 ## Oct 29: 
 * in a day, found 161, not linear, first hour was a lot, then found less in the next 23
-* 
 
 ## Oct 22:
 * Jai/Roger will look into setting up an instance of UTMediaCAT to scan twitter and domains that use Newspaper/RSS 
@@ -31,6 +34,11 @@
 * Yuya/Roger also looking at Warc issue
 
 # Crawler (Plan B) Test on NYT, CNN, BBC  
+## Nov 5:
+* database/save state: not yet working; don't go with sql-lite; use MySQL or other
+* we will increase server capacity to 40 gb & 4gb RAM, 
+* We are targetting December to finish implementing the database, and getting ready to do a baseline crawl.
+
 ## Oct 29:
 * debugged problem of not picking anything up
 * memory issue: even with six minute interval of memory logging, we're not able to see why memory usage goes up suddenly
@@ -76,8 +84,6 @@
 * William/Yuya will also implement a log per web domain per crawl (instead of all together)
 * fixes that were implemented to crawler need to be implemented in the multi-thread crawler, needs to be done manually - William
 * keep on eye on this: readability issue was implemented over the summer, and this makes the crawl faster, but that also leads to greater instability, the source of the errors we saw this week.
-
-
 
 ## notes
 * Oct 1: 
