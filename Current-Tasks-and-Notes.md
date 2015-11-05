@@ -3,7 +3,9 @@
 *add the archiving of source articles that are found, and have this reflected in the interface
 
 # Weekly sweeps
-## Nov 5: ongoing, need to add all the necessary referring sites
+## Nov 5: 
+* started without a hitch
+* need to add all the necessary referring sites
 
 ## Oct 29: 
 * in a day, found 161, not linear, first hour was a lot, then found less in the next 23
