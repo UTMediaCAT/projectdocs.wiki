@@ -20,7 +20,8 @@
 
 # WARC
 ##Nov 5
-* WARC'ing is done!
+* WARC'ing is not done: there was a memory crash
+* WARC: dynamic number of processes based on how much memory is available
 * WARCs have been checked
 
 ## Oct 29
