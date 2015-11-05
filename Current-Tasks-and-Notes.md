@@ -3,17 +3,24 @@
 *add the archiving of source articles that are found, and have this reflected in the interface
 
 # Weekly sweeps
+## Nov 5: ongoing, need to add all the necessary referring sites
+
 ## Oct 29: 
 * in a day, found 161, not linear, first hour was a lot, then found less in the next 23
 
 ## Oct 22:
 * Jai/Roger will look into setting up an instance of UTMediaCAT to scan twitter and domains that use Newspaper/RSS 
 # Image preservation and style sheets preservation
+
 ## Oct 15
 * generally, the WPull is working really well, takes about 100 seconds to generate the WARC 
 * occasionally, some strange issues, like black background, but doesn't affect the text and links
 
 # WARC
+##Nov 5
+* WARC'ing is done!
+* WARCs have been checked
+
 ## Oct 29
 * WARC'ing also can take up a lot of memory, approx 2 minutes for each hit, need to implement a queue with a maximum number of simultaneous processes.
 
@@ -101,6 +108,10 @@
 - question: does anyone get mad at us, kick out our user agent?
 
 # CSS Selectors
+##Nov 5
+* need some examples from Vinnie of CSS Selectors that need regular expression trouble shooting
+
+
 ## Oct 29
 * CSS selector interface needs to be implemented
 * generally going well, and will go over with William next week
