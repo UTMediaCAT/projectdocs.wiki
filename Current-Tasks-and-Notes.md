@@ -19,7 +19,12 @@
 * occasionally, some strange issues, like black background, but doesn't affect the text and links
 
 # WARC
-##Nov 5
+## Nov 12
+* WARC'ing is stable, can do a maximum at 2 WARCs at a time, but this can be increased
+* PDF-viewer: this is nearly ready, just need to have code merged
+* there was only one bad WARC
+
+## Nov 5
 * WARC'ing is not done: there was a memory crash
 * WARC: dynamic number of processes based on how much memory is available
 * WARCs have been checked
@@ -44,6 +49,14 @@
 * Yuya/Roger also looking at Warc issue
 
 # Crawler (Plan B) Test on NYT, CNN, BBC  
+## Nov 12:
+* no crash, but 2 processes are stuck, might be external
+* Next Tuesday: Yuya, Jai, and William will meet to talk about database
+* no other problems as of right now.
+* we'll attempt to separate out the text of the article in order to make it available for comparison on re-crawls
+* finding about 20 hits a day, mostly on NYT
+* CSS selectors: 
+
 ## Nov 5:
 * database/save state: not yet working; don't go with sql-lite; use MySQL or other
 * we will increase server capacity to 40 gb & 4gb RAM, 
@@ -111,7 +124,11 @@
 - question: does anyone get mad at us, kick out our user agent?
 
 # CSS Selectors
-##Nov 5
+## Nov 12
+* code is implemented to find CSS selectors as part of Newspaper, but we need UI on the site, so that a user can go in and plug in CSS selectors based on domain
+* 
+
+## Nov 5
 * need some examples from Vinnie of CSS Selectors that need regular expression trouble shooting
 
 
