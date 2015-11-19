@@ -1,8 +1,8 @@
 #Database:
 ## Nov 19:
-meeting yesterday for the database selection
-thought of how to optimize going with MySQL with Django implement
-Django can have multiple have dbs, keep existing SQL lite and implement new mysql database
+* meeting yesterday for the database selection
+* thought of how to optimize going with MySQL with Django implement
+* Django can have multiple have dbs, keep existing SQL lite and implement new mysql database
 *add the archiving of source articles that are found, and have this reflected in the interface - deferred
 
 
