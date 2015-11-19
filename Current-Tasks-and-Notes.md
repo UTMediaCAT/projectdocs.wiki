@@ -1,9 +1,17 @@
+#Move server
+## Nov 19
+* have documentation, diagrams ready for all processes
+* test new database and see how much RAM/cpu space is required
+* get email wording for permission to crawl sites
+* cost few hundred
+* set up meeting in mid December
+
 #Database:
 ## Nov 19:
 * meeting yesterday for the database selection
 * thought of how to optimize going with MySQL with Django implement
 * Django can have multiple have dbs, keep existing SQL lite and implement new mysql database
-*add the archiving of source articles that are found, and have this reflected in the interface - deferred
+* add the archiving of source articles that are found, and have this reflected in the interface - deferred
 
 
 ## Nov 5:
@@ -61,11 +69,9 @@ daily weekly sweeps is fine for newspaper
 
 # Crawler (Plan B) Test on NYT, CNN, BBC  
 ## Nov 19:
-crawler not run this week, will run next week
-
-implement to store the text as well for each article, naive implementation to show the text around the found keyword based on text and matched keyword. recreate in articles. not currently stored in database. full text stored so see surrounding text. takes 5-10 seconds to load text in "Matched Keywords" - this will be used for the comparison of text when it's separated out
-
-anchor text is still required - william and yuya getting the link
+* crawler not run this week, will run next week
+* implement to store the text as well for each article, naive implementation to show the text around the found keyword based on text and matched keyword. recreate in articles. not currently stored in database. full text stored so see surrounding text. takes 5-10 seconds to load text in "Matched Keywords" - this will be used for the comparison of text when it's separated out
+* anchor text is still required - william and yuya getting the link
 
 lots of cn.nytimes.com 
 
