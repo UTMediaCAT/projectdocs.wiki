@@ -63,7 +63,7 @@ daily weekly sweeps is fine for newspaper
 ## Nov 19:
 crawler not run this week, will run next week
 
-implement to store the text as well for each article, naive implementation to show the text around the found keyword based on text and matched keyword. recreate in articles. not currently stored in database. full text stored so see surrounding text. takes 5-10 seconds to load text in "Matched Keywords"
+implement to store the text as well for each article, naive implementation to show the text around the found keyword based on text and matched keyword. recreate in articles. not currently stored in database. full text stored so see surrounding text. takes 5-10 seconds to load text in "Matched Keywords" - this will be used for the comparison of text when it's separated out
 
 anchor text is still required - william and yuya getting the link
 
