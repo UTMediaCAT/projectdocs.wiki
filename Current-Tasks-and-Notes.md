@@ -150,6 +150,7 @@ lots of cn.nytimes.com
 UI for CSS selectors on the site - for adding selectors. go to a site in referring sites and click on the site, can add css selectors at the bottom of the page
 needs to be hooked up to the crawler
 right now only hooked up to date modified and author
+* will Alejandro want to add CSS selectors to the old database sites as well? will he use the old database?
 
 ## Nov 12
 * code is implemented to find CSS selectors as part of Newspaper, but we need UI on the site, so that a user can go in and plug in CSS selectors based on domain
