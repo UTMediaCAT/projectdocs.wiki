@@ -1,8 +1,19 @@
 #Database:
+## Nov 19:
+meeting yesterday for the database selection
+thought of how to optimize going with MySQL with Django implement
+Django can have multiple have dbs, keep existing SQL lite and implement new mysql database
+*add the archiving of source articles that are found, and have this reflected in the interface - deferred
+
+
 ## Nov 5:
-*add the archiving of source articles that are found, and have this reflected in the interface
+*add the archiving of source articles that are found, and have this reflected in the interface 
 
 # Weekly sweeps
+## Nov 19
+daily weekly sweeps is fine for newspaper
+* need to add all the necessary referring sites - deferred for Alejandro to add
+
 ## Nov 5: 
 * started without a hitch
 * need to add all the necessary referring sites
@@ -49,6 +60,16 @@
 * Yuya/Roger also looking at Warc issue
 
 # Crawler (Plan B) Test on NYT, CNN, BBC  
+## Nov 19:
+crawler not run this week, will run next week
+
+implement to store the text as well for each article, naive implementation to show the text around the found keyword based on text and matched keyword. recreate in articles. not currently stored in database. full text stored so see surrounding text. takes 5-10 seconds to load text in "Matched Keywords"
+
+anchor text is still required - william and yuya getting the link
+
+lots of cn.nytimes.com 
+
+
 ## Nov 12:
 * no crash, but 2 processes are stuck, might be external
 * Next Tuesday: Yuya, Jai, and William will meet to talk about database
@@ -124,6 +145,12 @@
 - question: does anyone get mad at us, kick out our user agent?
 
 # CSS Selectors
+
+## Nov 19
+UI for CSS selectors on the site - for adding selectors. go to a site in referring sites and click on the site, can add css selectors at the bottom of the page
+needs to be hooked up to the crawler
+right now only hooked up to date modified and author
+
 ## Nov 12
 * code is implemented to find CSS selectors as part of Newspaper, but we need UI on the site, so that a user can go in and plug in CSS selectors based on domain
 * 
