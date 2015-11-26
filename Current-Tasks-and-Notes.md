@@ -8,6 +8,12 @@ Priority queuing using the Google, in the form of "keyword site:"
 
 Team to Meet on tuesday for Diagrams and testing
 
+testing over summer - 1 instance to 1.5 instance per cpu core
+
+also in future parallel per site couple of nytimes still 1-1.5 per core
+
+Jai got his placement because of the work he did for UTMEDIACAT!
+
 ## Nov 19
 * have documentation, diagrams ready for all processes
 * test new database and see how much RAM/cpu space is required
