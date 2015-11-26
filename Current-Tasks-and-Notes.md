@@ -2,6 +2,7 @@
 
 ## Nov 26
 After 1pm meeting to go through ideal backlink export format for priority queuing
+Priority queuing using the Google
 
 ## Nov 19
 * have documentation, diagrams ready for all processes
