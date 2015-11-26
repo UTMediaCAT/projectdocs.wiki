@@ -1,4 +1,8 @@
 #Move server
+
+## Nov 26
+After 1pm meeting to go through ideal backlink export format for priority queuing
+
 ## Nov 19
 * have documentation, diagrams ready for all processes
 * test new database and see how much RAM/cpu space is required
