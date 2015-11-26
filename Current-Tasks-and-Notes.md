@@ -6,6 +6,8 @@ After 1pm meeting to go through ideal backlink export format for priority queuin
 
 Priority queuing using the Google, in the form of "keyword site:"
 
+Team to Meet on tuesday for Diagrams and testing
+
 ## Nov 19
 * have documentation, diagrams ready for all processes
 * test new database and see how much RAM/cpu space is required
