@@ -32,7 +32,7 @@ Source cites having aliases - not through the keywords - aliases can be done
 
 
 ## Nov 5:
-*add the archiving of source articles that are found, and have this reflected in the interface 
+* add the archiving of source articles that are found, and have this reflected in the interface 
 
 # Weekly sweeps
 ## Nov 19
