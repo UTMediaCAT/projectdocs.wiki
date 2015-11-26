@@ -13,13 +13,16 @@ will cost few hundred dollars with IITS
 
 #Database:
 ## Nov 26:
-Not yet work on implementation
-Made tool for testing CSS selectors. Current solution is doing it in the browser. Browser CSS selectors might not be the same implementation as the XML one - depends on which browser you use. Python script to use the xml stuff, same stuff that the crawler uses to test accurately. Needs SSH access to server needs access to get database to site. 
+MySQL update: Not yet work on implementation
 
 Entering them through web interface
 Testing them solution: get all selectors from db from a given site, evaluate a given page for every selector in place. vs. paste in every time. Create account for vinnie, login and test ssh connect to db.
 
 Alternate option: Django page instead to run and test selector
+
+Source articles - Jai - in progress
+now working for new results. but now have to go and do it retroactively - make a script to go and get the source sites now
+Source cites having aliases - not through the keywords - aliases can be done
 
 ## Nov 19:
 * meeting yesterday for the database selection
@@ -83,6 +86,10 @@ daily weekly sweeps is fine for newspaper
 
 # Crawler (Plan B) Test on NYT, CNN, BBC  
 ## Nov 26:
+CSS selector update:
+Made tool for testing CSS selectors. Current solution is doing it in the browser. Browser CSS selectors might not be the same implementation as the XML one - depends on which browser you use. Python script to use the xml stuff, same stuff that the crawler uses to test accurately. Needs SSH access to server needs access to get database to site. 
+
+
 * display and keyword matched keyword - highlight keyword
 * costly to do for every article taking too much time
 * shows all text and highlights all matching keywords
