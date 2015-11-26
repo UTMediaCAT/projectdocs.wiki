@@ -5,6 +5,11 @@
 * get email wording for permission to crawl sites
 * cost few hundred
 * set up meeting in mid December
+may need more than 60gb
+RAM depends on how many sites in parallel
+swap space is slow if accessing all sites and accessing all memory
+an instance for 3 sites is 4gb memory being used
+will cost few hundred dollars with IITS
 
 #Database:
 ## Nov 19:
