@@ -86,6 +86,8 @@ daily weekly sweeps is fine for newspaper
 * display and keyword matched keyword - highlight keyword
 * costly to do for every article taking too much time
 * shows all text and highlights all matching keywords
+* crash in 2 weeks but ran again and since then hasn't stopped
+* anchor text is halfway there - the text of links
 
 ## Nov 19:
 * crawler not run this week, will run next week
