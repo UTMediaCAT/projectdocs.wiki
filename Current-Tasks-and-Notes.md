@@ -12,6 +12,15 @@ an instance for 3 sites is 4gb memory being used
 will cost few hundred dollars with IITS
 
 #Database:
+## Nov 26:
+Not yet work on implementation
+Made tool for testing CSS selectors. Current solution is doing it in the browser. Browser CSS selectors might not be the same implementation as the XML one - depends on which browser you use. Python script to use the xml stuff, same stuff that the crawler uses to test accurately. Needs SSH access to server needs access to get database to site. 
+
+Entering them through web interface
+Testing them solution: get all selectors from db from a given site, evaluate a given page for every selector in place. vs. paste in every time. Create account for vinnie, login and test ssh connect to db.
+
+Alternate option: Django page instead to run and test selector
+
 ## Nov 19:
 * meeting yesterday for the database selection
 * thought of how to optimize going with MySQL with Django implement
@@ -73,6 +82,11 @@ daily weekly sweeps is fine for newspaper
 * Yuya/Roger also looking at Warc issue
 
 # Crawler (Plan B) Test on NYT, CNN, BBC  
+## Nov 26:
+* display and keyword matched keyword - highlight keyword
+* costly to do for every article taking too much time
+* shows all text and highlights all matching keywords
+
 ## Nov 19:
 * crawler not run this week, will run next week
 * implement to store the text as well for each article, naive implementation to show the text around the found keyword based on text and matched keyword. recreate in articles. not currently stored in database. full text stored so see surrounding text. takes 5-10 seconds to load text in "Matched Keywords" - this will be used for the comparison of text when it's separated out
