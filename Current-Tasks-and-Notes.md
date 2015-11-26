@@ -22,7 +22,7 @@ Alternate option: Django page instead to run and test selector
 
 Source articles - Jai - in progress
 now working for new results. but now have to go and do it retroactively - make a script to go and get the source sites now
-Source cites having aliases - not through the keywords - aliases can be done
+
 
 ## Nov 19:
 * meeting yesterday for the database selection
@@ -219,6 +219,14 @@ right now only hooked up to date modified and author
 * Alejandro will send a list of sites to add to Vinnie, and Yuya will run an instance that won't be infinite to find which sites are not working for author/date/timestamp pick up - Sep 24
 
 # Alias/Tags
+## Nov 26
+keyword aliases
+aliases - do longer strings and stop if there's a match
+Source cites having aliases - not through the keywords - aliases can be done
+how to see when an alias/keyword is used without a link
+editorial decisions according to Haaretz but not providing a link
+right now it's totally separate. can be done through a manual query
+
 ## Oct 15
 * old code is somewhat in conflict, and needs to be pushed with updates - for Oct 22.
 * Jai has written code for scope alias and tags and cache, needs to be tested - OCt 1
