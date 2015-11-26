@@ -35,6 +35,9 @@ now working for new results. but now have to go and do it retroactively - make a
 * add the archiving of source articles that are found, and have this reflected in the interface 
 
 # Weekly sweeps
+## Nov 26
+* newspaper sweeps is fine - Alejandro to add still
+
 ## Nov 19
 daily weekly sweeps is fine for newspaper
 * need to add all the necessary referring sites - deferred for Alejandro to add
