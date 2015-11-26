@@ -232,12 +232,12 @@ right now only hooked up to date modified and author
 
 # Alias/Tags
 ## Nov 26
-keyword aliases
-aliases - do longer strings and stop if there's a match
-Source cites having aliases - not through the keywords - aliases can be done
-how to see when an alias/keyword is used without a link
-editorial decisions according to Haaretz but not providing a link
-right now it's totally separate. can be done through a manual query
+* keyword aliases
+* aliases - do longer strings and stop if there's a match
+* Source cites having aliases - not through the keywords - aliases can be done
+* how to see when an alias/keyword is used without a link
+* editorial decisions according to Haaretz but not providing a link
+* right now it's totally separate. can be done through a manual query
 
 ## Oct 15
 * old code is somewhat in conflict, and needs to be pushed with updates - for Oct 22.
