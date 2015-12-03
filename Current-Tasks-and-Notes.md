@@ -29,6 +29,7 @@ will cost few hundred dollars with IITS
 
 ## Dec 3:
 * Met to try do the MySQL: couldn't easily transfer the SQLite database to MySQL, so in the end, it might be easiest to have the Bot Discovery (Plan B) use MySQL for its RAM database, and keep the result database in SQLite. This will help with testing to ensure stability. Try to do for next week.
+* Still need to incorporate the saving of source URLs, and implement the changes to UI.
 
 ## Nov 26:
 MySQL update: Not yet work on implementation
@@ -139,6 +140,9 @@ lots of cn.nytimes.com
 * keep on eye on this: readability issue was implemented over the summer, and this makes the crawl faster, but that also leads to greater instability, the source of the errors we saw this week.
 
 # CSS Selectors
+
+## Dec 3
+* Code for testing CSS selectors, but it needs to be incorporated into the UI.
 
 ## Nov 19
 UI for CSS selectors on the site - for adding selectors. go to a site in referring sites and click on the site, can add css selectors at the bottom of the page
