@@ -1,5 +1,9 @@
 #Move server
 
+## Dec 3
+* Turns out that WARC'ing is going faster than we thought: approximately 800 URLs in 5 hours; 4 simultaneous processes take 1.7 GB Ram, with 2 processors. 
+* 
+
 ## Nov 26
 
 * After 1pm meeting to go through ideal backlink export format for priority queuing
@@ -22,6 +26,10 @@ an instance for 3 sites is 4gb memory being used
 will cost few hundred dollars with IITS
 
 #Database:
+
+## Dec 3:
+* Met to try do the MySQL: couldn't easily transfer the SQLite database to MySQL, so in the end, it might be easiest to have the Bot Discovery (Plan B) use MySQL for its RAM database, and keep the result database in SQLite. This will help with testing to ensure stability. Try to do for next week.
+
 ## Nov 26:
 MySQL update: Not yet work on implementation
 
@@ -68,6 +76,10 @@ daily weekly sweeps is fine for newspaper
 * occasionally, some strange issues, like black background, but doesn't affect the text and links
 
 # WARC
+
+## Dec 3:
+* For easy viewing, we thought we would put a PDF version of webpage as a link. However the Phantom JS process for the PDF is taking a long time. We will wait to see if Roger has a solution, and if not, perhaps we will look into adding a WARC viewer.
+
 ## Nov 12
 * WARC'ing is stable, can do a maximum at 2 WARCs at a time, but this can be increased
 * PDF-viewer: this is nearly ready, just need to have code merged
@@ -97,7 +109,12 @@ daily weekly sweeps is fine for newspaper
 * Chrome javascript is available, but it isn't trivial to automate. Question: does the DSU have WARC'ing functionality they can give us? Maybe talk to Anya before going to all the trouble.
 * Yuya/Roger also looking at Warc issue
 
-# Crawler (Plan B) Test on NYT, CNN, BBC  
+# Crawler (Plan B) Test on NYT, CNN, BBC 
+
+## Dec 3:
+* New Terminology: Bot Discovery for the Plan B, and Newspaper Crawler is RSS Discovery
+* test Bot Discovery with WARC'ing processes.
+ 
 ## Nov 26:
 CSS selector update:
 Made tool for testing CSS selectors. Current solution is doing it in the browser. Browser CSS selectors might not be the same implementation as the XML one - depends on which browser you use. Python script to use the xml stuff, same stuff that the crawler uses to test accurately. Needs SSH access to server needs access to get database to site. 
