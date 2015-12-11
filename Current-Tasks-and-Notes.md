@@ -27,6 +27,9 @@ will cost few hundred dollars with IITS
 
 #Database:
 
+## Dec 11:
+William working on this but needs testing, 14gb
+
 ## Dec 3:
 * Met to try do the MySQL: couldn't easily transfer the SQLite database to MySQL, so in the end, it might be easiest to have the Bot Discovery (Plan B) use MySQL for its RAM database, and keep the result database in SQLite. This will help with testing to ensure stability. Try to do for next week.
 * Still need to incorporate the saving of source URLs, and implement the changes to UI.
