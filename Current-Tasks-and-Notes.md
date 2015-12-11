@@ -32,7 +32,8 @@ will cost few hundred dollars with IITS
 3 site paused when out of space but resumed afterwards. 60gb on digital ocean most taken out by logs, text files to see error codes. logs not rotated. cron job to delete log searches, using 14gb for 3 sites for 2 weeks incl ram and swap space. move to db would be the same or more in terms of site timing
 if a db, marginally more optimized but move to db may be a little bigger but not much more
 
-William working on this but needs testing, 14gb
+William working on this, status is not ready to use, needs debug, check performance, check alternate ways to fix, 14gb
+timeline on that is that it will happen after the break
 
 ## Dec 3:
 * Met to try do the MySQL: couldn't easily transfer the SQLite database to MySQL, so in the end, it might be easiest to have the Bot Discovery (Plan B) use MySQL for its RAM database, and keep the result database in SQLite. This will help with testing to ensure stability. Try to do for next week.
