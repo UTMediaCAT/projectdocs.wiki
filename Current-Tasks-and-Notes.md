@@ -99,6 +99,11 @@ bbc 900 000
 cnn 470 000
 CNN the most hits so far likely because of transcripts
 
+google for mentions keywords not for backlinks
+ahrefs better you can filter it better, able to filter, they had some sort of ability to do so and then pay for those links
+if you're using that need a program, using API charges more. API command not helpful
+
+
 ## Dec 3:
 * New Terminology: Bot Discovery for the Plan B, and Newspaper Crawler is RSS Discovery
 * test Bot Discovery with WARC'ing processes.
