@@ -136,6 +136,11 @@ lots of cn.nytimes.com
 * We are targetting December to finish implementing the database, and getting ready to do a baseline crawl.
 
 # Optimizing plan b crawler:
+
+## Dec 11:
+priority queuing: few hundreds can be found, doing the whole thing would be difficulty
+limited results but many duplicates
+
 ## Priority Queuing (Oct 15):
 * search google for all aliases and then queue those hits.
 * problem: google doesn't search embedded links, would need a source code search for that, so Alejandro is going to write to google.
