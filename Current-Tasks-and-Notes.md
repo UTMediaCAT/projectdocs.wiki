@@ -35,14 +35,6 @@ if a db, marginally more optimized but move to db may be a little bigger but not
 William working on this, status is not ready to use, needs debug, check performance, check alternate ways to fix, 14gb
 timeline on that is that it will happen after the break
 
-nytimes, bbc, 2 weeks only being restarted
-finding unique ones still
-nytimes 1 million
-bbc 900 000
-cnn 470 000
-
-
-
 ## Dec 3:
 * Met to try do the MySQL: couldn't easily transfer the SQLite database to MySQL, so in the end, it might be easiest to have the Bot Discovery (Plan B) use MySQL for its RAM database, and keep the result database in SQLite. This will help with testing to ensure stability. Try to do for next week.
 * Still need to incorporate the saving of source URLs, and implement the changes to UI.
@@ -97,6 +89,15 @@ daily weekly sweeps is fine for newspaper
 * WARCs have been checked
 
 # Crawler (Plan B) Test on NYT, CNN, BBC 
+
+## Dec 11:
+
+nytimes, bbc, 2 weeks only being restarted
+finding unique ones still
+nytimes 1 million
+bbc 900 000
+cnn 470 000
+CNN the most hits so far likely because of transcripts
 
 ## Dec 3:
 * New Terminology: Bot Discovery for the Plan B, and Newspaper Crawler is RSS Discovery
