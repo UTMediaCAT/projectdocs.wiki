@@ -28,6 +28,10 @@ will cost few hundred dollars with IITS
 #Database:
 
 ## Dec 11:
+
+3 site paused when out of space but resumed afterwards. 60gb on digital ocean most taken out by logs, text files to see error codes. logs not rotated. cron job to delete log searches, using 14gb for 3 sites for 2 weeks incl ram and swap space. move to db would be the same or more in terms of site timing
+if a db, marginally more optimized but move to db may be a little bigger but not much more
+
 William working on this but needs testing, 14gb
 
 ## Dec 3:
