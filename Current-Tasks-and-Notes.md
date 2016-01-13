@@ -1,3 +1,7 @@
+# Open Issues in Github
+
+https://github.com/UTMediaCAT/Voyage/issues
+
 #Move server
 
 ## Dec 3
