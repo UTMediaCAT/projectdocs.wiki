@@ -1,3 +1,6 @@
+# Open Issues in Github
+https://github.com/UTMediaCAT/Voyage/issues
+
 # IITS Server Move
 * clear out VMs on Digital Ocean--Roger will check with Jai & Yuya
 * decided on VM type and size
