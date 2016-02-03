@@ -1,3 +1,7 @@
+# Updates have moved
+
+https://trello.com/b/Y4g02YiL
+
 # Open Issues in Github
 https://github.com/UTMediaCAT/Voyage/issues
 
